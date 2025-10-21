@@ -1,68 +1,32 @@
-nav{
-    height: 20px;
-    width: 100%;
-    display: flex;
-     flex-direction:row;
-}
-nav li{
-    
-    display:flex;
-    text-decoration: none;
+header{
+    position: fixed;
+    border-radius: 8px;
+    background:white;
+    border-bottom: 40px;
    
-    font-size: medium;
-    color:black;
-    justify-content: space-evenly;
+}
+nav{
+width: 100%;
+height: 40px;
+display: flex;
+justify-content: space-around;
 
+
+
+}
+nav ul{
+    display: flex;
+    gap: 160PX;
+  
+    text-decoration: none;
+    list-style: none;
 }
 .image img{
-width: 100%;
-height: 70%;
+     width: 1448px;
+   height: 658px;
 }
-.bookroom{
+.image p{
+    position: relative;
     display: flex;
-    justify-content: center;
-    background: rgb(163, 225, 109);
-    flex-direction: column;
-    border-radius: 8px;
-    margin-top: 40px;
-}
-.titlebook{
-    font-size: medium;
-    display: flex;
-    justify-content: center;
-height: 60px; 
-
-    align-items: center;
-}
-.dateperson{
-    height: 60px;
-  display: flex;
-  justify-content: center;
-  flex-direction: row;
-}
-.sectionroom{
-    display: flex;
-    flex-direction: column;
     
-    
-}
-.divrooms{
-    height: 100px;
-    width: 40px;
-    border-radius: 8px;
-
-
-}
-.divservice{
-    display: flex;
-    height: 50px;
-
-    flex-direction: row;
-    
-
-    
-}
-.divservice img{
-    
-    border-radius: 8px;
 }
